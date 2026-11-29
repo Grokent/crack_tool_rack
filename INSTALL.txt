@@ -1,0 +1,68 @@
+CRACK TOOL RACK (1.0.0)
+=======================
+
+WHAT THIS IS
+  A standalone BepInEx 5 / Harmony plugin that adds a buildable Tool Rack to
+  CRACK's toolbox scaffolding. The rack is a horizontal crossbeam with four of
+  the game's tool-holder clamps on its front face. It bolts between two poles
+  like a vanilla crossbeam, holds four tools, and costs one toolbox part.
+
+DISCLAIMER
+  This project is 100% vibe coded and 100% the product of AI use. It is an
+  unofficial fan project. I make no claims of ownership over CRACK or anything
+  derived from it. All credit and all rights belong to Rafoli. No game code or
+  game asset files are redistributed here.
+
+REQUIREMENTS
+  - Windows 10/11, or Linux / Steam Deck (native or Proton)
+  - CRACK installed through Steam (AppID 4312190)
+  - BepInEx 5.4.23.6 or newer 5.x (the Thunderstore install pulls it in)
+
+INSTALL - RECOMMENDED
+  Install from Thunderstore with r2modman or Gale:
+    https://thunderstore.io/c/crack/p/Grokent/Tool_Rack/
+  BepInEx is installed automatically from the BepInExPack dependency.
+
+INSTALL - MANUAL
+  1. Close CRACK.
+  2. Install BepInEx 5.4.23.6 or newer 5.x for CRACK.
+  3. Download the plugin-only zip from:
+       https://github.com/Grokent/crack_tool_rack/releases/latest
+  4. Copy CrackToolRack.dll into:
+       BepInEx/plugins/CrackToolRack/
+  5. Native Linux only: add this once under Steam > CRACK > Properties >
+     Launch Options. Native Windows needs no launch option.
+       ./run_bepinex.sh %command%
+  6. Launch CRACK through Steam normally.
+
+USING IT
+  - Hold the toolbox and press Use to start placing scaffolding.
+  - Scroll until the piece name reads "Tool Rack".
+  - Aim between two poles as if placing a horizontal crossbeam, then tighten
+    both bolts.
+  - Drop tools onto the clamps to stow them. Press E on a stowed tool to take
+    it back.
+  - The rack holds 4 tools and costs 1 toolbox part.
+  - Story mode only. Incremental already has fixed tool racks.
+  - Dismantling or collapsing the rack drops its tools. Tools on the rack are
+    saved as world items and re-stowed after loading.
+
+LOGS AND SETTINGS
+  Log:    BepInEx/LogOutput.log
+  Look for: Tool Rack loaded
+  Config: BepInEx/config/Grokent.CrackToolRack.cfg
+
+UNINSTALL
+  Delete BepInEx/plugins/CrackToolRack/
+  Remove BepInEx itself only if you do not use any other BepInEx mod.
+
+NOTE
+  CRACK detects mod loaders itself. As with any BepInEx plugin, the save and
+  session are marked modded, which disables leaderboard uploads and modded-host
+  co-op restrictions. Offline play is unaffected. Every player in a co-op
+  session needs the same mod version.
+
+  BepInEx on Windows injects through winhttp.dll. Some antivirus tools may flag
+  it as a false positive; that file is part of the standard BepInEx mod loader.
+
+  CRACK and all related content belong to Rafoli.

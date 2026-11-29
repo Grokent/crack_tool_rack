@@ -1,0 +1,24 @@
+# Thunderstore packaging config for CRACK - Tool Rack.
+# See the Thunderstore workspace README for packaging rules.
+
+[defaults]
+namespace = "Grokent"
+community = "crack"
+icon = "thunderstore/icon.png"
+readme = "thunderstore/README.md"
+changelog = "thunderstore/CHANGELOG.md"
+nsfw = false
+
+[defaults.version]
+file = "src/CrackToolRack/ToolRackPlugin.cs"
+regex = 'Version\s*=\s*"([0-9]+\.[0-9]+\.[0-9]+)"'
+
+[[package]]
+name = "Tool_Rack"
+description = "Adds a buildable scaffolding tool rack: four tool holders mounted on a crossbeam that bolts between two poles."
+website_url = ""
+categories = ["mods"]
+dependencies = ["BepInEx-BepInExPack-5.4.2305"]
+
+[package.payload]
+"src/CrackToolRack/bin/Release/CrackToolRack.dll" = "BepInEx/plugins/CrackToolRack/"

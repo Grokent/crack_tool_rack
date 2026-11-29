@@ -1,0 +1,13 @@
+bin/
+obj/
+tools/
+release/
+dist/
+thunderstore/dist/
+thunderstore/candidates/
+*.publish.json
+AGENTS.md
+art/
+.DS_Store
+tools
+tools/
