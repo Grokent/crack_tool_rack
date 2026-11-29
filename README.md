@@ -49,7 +49,10 @@ use any other BepInEx mod.
 2. Scroll until the piece name reads **Tool Rack**.
 3. Aim between two poles, the same way you place a horizontal crossbeam, then
    tighten both bolts.
-4. Drop tools onto the clamps to stow them. Press **E** on a stowed tool to take
+4. Press **R** before placing to flip the clamps to the opposite face of the
+   beam. The placement preview shows the clamp row, so you can see which way it
+   will face.
+5. Drop tools onto the clamps to stow them. Press **E** on a stowed tool to take
    it back.
 
 The rack holds **4 tools**. It costs **1 toolbox part** and has the same
@@ -71,6 +74,8 @@ toolbox entry are registered at runtime with Harmony.
 
 - Story mode only. Incremental already has fixed tool racks, so the new piece is
   not added there.
+- Racks built facing either way are saved as ordinary scaffold pieces, so the
+  chosen side survives reload and co-op.
 - Tools on the rack are saved as world items. After loading a save they are
   restored and automatically re-stowed.
 - Dismantling the rack or letting it collapse drops its tools.
@@ -84,7 +89,8 @@ toolbox entry are registered at runtime with Harmony.
 - Config: `BepInEx/config/Grokent.CrackToolRack.cfg`
 
 The config exposes `SlotSpacingScale`, `HeightOffset`, and `ForwardOffset` for the
-holder layout, plus verbose logging.
+holder layout, `ShowPlacementPreview` to turn the clamp hologram off, `RotateKey`
+to rebind the facing toggle (default `<Keyboard>/r`), plus verbose logging.
 
 ## Build from source (developers)
 

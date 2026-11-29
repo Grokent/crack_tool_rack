@@ -12,7 +12,10 @@ with a hammer.
 1. Hold the toolbox and press **Use** to start placing scaffolding.
 2. Scroll until the piece name reads **Tool Rack**.
 3. Aim between two poles, the same way you place a horizontal crossbeam.
-4. Drop tools onto the clamps to stow them. Press **E** on a stowed tool to take
+4. Press **R** before placing to flip the clamps to the opposite face of the
+   beam. The placement preview shows the clamp row, so you can see which way it
+   will face.
+5. Drop tools onto the clamps to stow them. Press **E** on a stowed tool to take
    it back.
 
 The rack holds **4 tools** and costs **1 toolbox part**, the same as a horizontal
@@ -51,6 +54,8 @@ in automatically from the BepInExPack dependency.
 
 ## Notes
 
+- Racks built facing either way are saved as ordinary scaffold pieces, so the
+  chosen side survives reload and co-op.
 - Tools on the rack are saved as world items. After loading a save they are
   restored and automatically re-stowed onto the nearest rack.
 - If a rack is dismantled or collapses, its tools drop to the ground.
